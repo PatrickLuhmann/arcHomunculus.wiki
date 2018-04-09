@@ -11,5 +11,9 @@ Welcome to the Homunculus wiki!
     * CurrentValue // change this to NowValue???
     * DiffValue
     * PbValue // this is a string with format ## ( ## )
+  * What about the "daily PB"?
+    * Use a star at the end of the row? It seems like it would be easy to add an icon at the end of the row.
+    * Or do something else?
+    * Allow the user to customize this?
 * Do the interaction buttons (i.e. success, failure) need properties, or are they assumed to always exist in a certain manner?
 * How does the timer work? Who is updating the timer? Is it the ViewModel that is constantly changing the property, and the View automatically updates every time it changes? Or is there more work that needs to be done in the View or the ViewModel?
