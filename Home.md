@@ -6,7 +6,7 @@ Welcome to the Homunculus wiki!
   * Each item will be a string, as that seems to be the easiest way to do it.
   * The ViewModel is responsible for formatting the strings. For example, the "PB" string will be a number followed by another number in parentheses. Otherwise, there would need to be two properties (one for each number) plus the View would have to explicitly place the parentheses symbols.
   * The names of the property for the list of items is SplitList. It is a List of type SplitVM.
-  * The members of SplitVM are all public strings. They are named:
+  * The properties of SplitVM are all strings. They are named:
     * SplitName
     * CurrentValue // change this to NowValue???
     * DiffValue
