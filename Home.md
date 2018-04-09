@@ -17,3 +17,9 @@ Welcome to the Homunculus wiki!
     * Allow the user to customize this?
 * Do the interaction buttons (i.e. success, failure) need properties, or are they assumed to always exist in a certain manner?
 * How does the timer work? Who is updating the timer? Is it the ViewModel that is constantly changing the property, and the View automatically updates every time it changes? Or is there more work that needs to be done in the View or the ViewModel?
+
+# Other Controls
+* Failure button
+  * Clicking this causes the CurrentValue of the current split to increment by 1.
+  * Where is the callback method?
+  * Who keeps track of the current split?
