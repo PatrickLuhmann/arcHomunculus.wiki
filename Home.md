@@ -10,7 +10,10 @@ Welcome to the Homunculus wiki!
     * SplitName
     * CurrentValue // change this to NowValue???
     * DiffValue
+      * This is equal to the PB number minus the current number (thus, positive means worse and negative means better).
     * PbValue // this is a string with format ## ( ## )
+      * The first number is the PB number of failures for this split.
+      * The second number is the cumulative number of failures for the PB run.
   * What about the "daily PB"?
     * Use a star at the end of the row? It seems like it would be easy to add an icon at the end of the row.
     * Or do something else?
