@@ -26,3 +26,12 @@ Welcome to the Homunculus wiki!
   * Clicking this causes the CurrentValue of the current split to increment by 1.
   * Where is the callback method?
   * Who keeps track of the current split?
+
+# Use Case: Editing Splits - Method 1
+* The user clicks the Edit Splits button.
+* The Edit Splits window is displayed. It is populated with the current splits, one on each line of a basic text box.
+* The user types in the text box and moves things around, using the standard text editing commands.
+* The user clicks the Done button when they are finished editing the splits and they want to accept the changes.
+* The user clicks the Cancel button in order to reject all changes that have been made.
+  * The Close Window button can also be used for the same purpose.
+* The Edit Splits windows disappears. The Main Window is updated if the splits have changed.
