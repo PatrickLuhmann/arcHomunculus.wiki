@@ -24,10 +24,14 @@ Welcome to the Homunculus wiki!
 # ViewModel Methods Exposed To The View
 * SuccessProc()
   * Indicates that the current split was successful.
+  * The next split in the list becomes the new current split.
+  * If there is no next split (i.e. the final split is successful) then the run will be marked complete.
+    * **TODO: What does this mean?**
+  * If there are no splits defined, then this method will throw an ArgumentOutOfRangeException.
 * FailureProc()
   * Indicates that a failure occurred during the current split.
   * The failure count for the current split will be incremented.
-  * If there are no splits defined, then this method does nothing.
+  * If there are no splits defined, then this method will throw an ArgumentOutOfRangeException.
 * SetSplits(string)
   * Provides the list of splits, formatted as a single string with splits separated by a newline character.
 
