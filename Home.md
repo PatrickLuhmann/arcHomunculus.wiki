@@ -34,6 +34,8 @@ Welcome to the Homunculus wiki!
   * If there are no splits defined, then this method will throw an ArgumentOutOfRangeException.
 * SetSplits(string)
   * Provides the list of splits, formatted as a single string with splits separated by a newline character.
+  * Empty (i.e. composed of all whitespace characters) splits will be ignored.
+    * This means the caller doesn't need to implement a check for this, making it simpler.
   * A string with no splits is allowed. This will clear out any existing splits.
     * It is the responsibility of the "start run" logic to enforce the rule that there must be at least one split before starting a run.
     * null is also allowed and is treated the same as an empty string.
