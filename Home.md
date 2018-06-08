@@ -26,6 +26,8 @@ Welcome to the Homunculus wiki!
   * Indicates that the current split was successful.
 * FailureProc()
   * Indicates that a failure occurred during the current split.
+  * The failure count for the current split will be incremented.
+  * If there are no splits defined, then this method does nothing.
 * SetSplits(string)
   * Provides the list of splits, formatted as a single string with splits separated by a newline character.
 
