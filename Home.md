@@ -37,6 +37,7 @@ Welcome to the Homunculus wiki!
   * A string with no splits is allowed. This will clear out any existing splits.
     * It is the responsibility of the "start run" logic to enforce the rule that there must be at least one split before starting a run.
     * null is also allowed and is treated the same as an empty string.
+  * **TODO: What happens when splits are changed? Start over? Try to identify changes and incorporate them?**
 
 # Other Controls
 * Failure button
