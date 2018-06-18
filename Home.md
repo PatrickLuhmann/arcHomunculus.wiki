@@ -47,33 +47,6 @@ Welcome to the Homunculus wiki!
   * Where is the callback method?
   * Who keeps track of the current split?
 
-# Model
-* Constructor
-  * Automatically open the last file used?
-  * Create a new DataSet with schema if no file opened?
-* CreateChallenge()
-  * In: ChallengeName [string]
-  * In: Splits [list of Split objects]
-  * Adds a row to the Challenges table.
-  * Adds rows to the Splits table.
-* GetChallenges()
-  * Return: List of challenge names [List of string objects]
-  * Returns a list of all the challenges in the database.
-* GetSplits()
-  * In: ChallengeName [string]
-  * Return: The splits for the challenge [list of Split objects]
-* CreateNewRun()
-  * In: ChallengeName [string]
-  * Return: Default split values [list of int objects]
-  * Adds a row to the Runs table.
-  * Adds rows to the Count table, one for each Split in the Challenge, related back to the Run.
-  * Returns a list of integers that the caller can use for the run. Every element is set to -1 so that the caller knows that the run hasn't started yet.
-    * Why do this? How does it make things easier for the caller? They already know how many splits there are (because they called GetSplits in order to display them to the user) so allocating a list of ints for themselves is not a burden.
-* GetRuns()
-  * In: ChallengeName
-  * Return: The split values for each run [list, each element is a list of int objects]
-
-
 # Use Case: Editing Splits - Method 1
 * The user clicks the Edit Splits button.
 * The Edit Splits window is displayed. It is populated with the current splits, one on each line of a basic text box.
